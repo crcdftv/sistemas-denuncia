@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Project specific
+build/
+dist/
+*.exe
+*.msi
+*.spec
+*.ico
+*.pyd
+
+# Database (local dev only - production DB is on network share)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Config with secrets
+config.ini
+.env
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# Temp
+temp/
+tmp/
+*.tmp
+
+# Backup
+backup/
+*.bak
+
+# Cx_Freeze
+Sistema_de_Den_ncias.egg-info/
+
+# Test files
+test_*.py
+check_*.py
+debug_*.py
+fix_*.py
